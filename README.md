@@ -1,70 +1,68 @@
-# Getting Started with Create React App
+# 🩸 RedThread - Intelligent Blood Donation Platform
 
-This project was bootstrapped with [Create React App](https://github.com/facebook/create-react-app).
+RedThread is a comprehensive full-stack web application designed to connect blood donors, hospitals, and blood banks during emergencies. It uses intelligent matching algorithms, real-time notifications, and blockchain-based transparency to save lives.
 
-## Available Scripts
+## ✨ Features
 
-In the project directory, you can run:
+### 👤 For Donors
+- Register with blood group and location
+- Receive emergency blood requests via SMS/push notifications
+- Accept/reject requests with one click
+- Track donation history and earn reward points
+- View nearby hospitals on interactive map
+- Reliability score based on responsiveness
 
-### `npm start`
+### 🏥 For Hospitals
+- Create emergency blood requests with urgency levels
+- Automatic donor matching based on compatibility and distance
+- Real-time tracking of donor responses
+- View nearby donors on live map
+- Fallback to blood banks if donors insufficient
+- Blockchain-verified donation records
 
-Runs the app in the development mode.\
-Open [http://localhost:3000](http://localhost:3000) to view it in your browser.
+### 🏪 For Blood Banks
+- Manage blood inventory in real-time
+- Receive requests from hospitals
+- Track dispatched units
+- Update stock levels
 
-The page will reload when you make changes.\
-You may also see any lint errors in the console.
+### 👑 For Admins
+- Verify hospitals and blood banks
+- Monitor all requests and donations
+- View system analytics
+- Detect suspicious activity
+- Access blockchain ledger
 
-### `npm test`
+## 🚀 Tech Stack
 
-Launches the test runner in the interactive watch mode.\
-See the section about [running tests](https://facebook.github.io/create-react-app/docs/running-tests) for more information.
+**Frontend:**
+- React 18
+- Material-UI v5
+- Framer Motion (animations)
+- React Leaflet / Google Maps
+- Socket.IO Client
+- Axios
+- React Hot Toast
 
-### `npm run build`
+**Backend:**
+- Node.js / Express
+- PostgreSQL with Sequelize
+- JWT Authentication
+- Socket.IO (real-time)
+- Twilio (SMS)
+- Winston (logging)
+- Custom Blockchain Ledger
 
-Builds the app for production to the `build` folder.\
-It correctly bundles React in production mode and optimizes the build for the best performance.
+## 📋 Prerequisites
 
-The build is minified and the filenames include the hashes.\
-Your app is ready to be deployed!
+- Node.js (v18 or higher)
+- npm or yarn
+- PostgreSQL (v14 or higher)
+- Git
 
-See the section about [deployment](https://facebook.github.io/create-react-app/docs/deployment) for more information.
+## 🔧 Installation
 
-### `npm run eject`
-
-**Note: this is a one-way operation. Once you `eject`, you can't go back!**
-
-If you aren't satisfied with the build tool and configuration choices, you can `eject` at any time. This command will remove the single build dependency from your project.
-
-Instead, it will copy all the configuration files and the transitive dependencies (webpack, Babel, ESLint, etc) right into your project so you have full control over them. All of the commands except `eject` will still work, but they will point to the copied scripts so you can tweak them. At this point you're on your own.
-
-You don't have to ever use `eject`. The curated feature set is suitable for small and middle deployments, and you shouldn't feel obligated to use this feature. However we understand that this tool wouldn't be useful if you couldn't customize it when you are ready for it.
-
-## Learn More
-
-You can learn more in the [Create React App documentation](https://facebook.github.io/create-react-app/docs/getting-started).
-
-To learn React, check out the [React documentation](https://reactjs.org/).
-
-### Code Splitting
-
-This section has moved here: [https://facebook.github.io/create-react-app/docs/code-splitting](https://facebook.github.io/create-react-app/docs/code-splitting)
-
-### Analyzing the Bundle Size
-
-This section has moved here: [https://facebook.github.io/create-react-app/docs/analyzing-the-bundle-size](https://facebook.github.io/create-react-app/docs/analyzing-the-bundle-size)
-
-### Making a Progressive Web App
-
-This section has moved here: [https://facebook.github.io/create-react-app/docs/making-a-progressive-web-app](https://facebook.github.io/create-react-app/docs/making-a-progressive-web-app)
-
-### Advanced Configuration
-
-This section has moved here: [https://facebook.github.io/create-react-app/docs/advanced-configuration](https://facebook.github.io/create-react-app/docs/advanced-configuration)
-
-### Deployment
-
-This section has moved here: [https://facebook.github.io/create-react-app/docs/deployment](https://facebook.github.io/create-react-app/docs/deployment)
-
-### `npm run build` fails to minify
-
-This section has moved here: [https://facebook.github.io/create-react-app/docs/troubleshooting#npm-run-build-fails-to-minify](https://facebook.github.io/create-react-app/docs/troubleshooting#npm-run-build-fails-to-minify)
+1. **Clone the repository**
+   ```bash
+   git clone https://github.com/yourusername/redthread.git
+   cd redthread
